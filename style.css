@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: #0f172a;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.app-header {
+  padding: 20px;
+  text-align: center;
+  background: #020617;
+  border-bottom: 1px solid #1e293b;
+}
+
+.app-header h1 {
+  font-size: 26px;
+}
+
+/* MAIN BODY */
+.app-body {
+  flex: 1;
+  padding: 20px;
+  max-width: 600px;
+  width: 100%;
+  margin: auto;
+}
+
+/* FOOTER */
+.app-footer {
+  padding: 12px;
+  text-align: center;
+  font-size: 13px;
+  background: #020617;
+  border-top: 1px solid #1e293b;
+}
+
+/* BUTTON */
+button {
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  background: #3b82f6;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+/* TOP BAR */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
+
+/* QUESTION */
+#question {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+/* OPTIONS */
+#options {
+  list-style: none;
+}
+
+#options li {
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #1e293b;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#options li:hover {
+  background: #334155;
+}
+
+/* STATES */
+.correct {
+  background: #16a34a !important;
+}
+
+.wrong {
+  background: #dc2626 !important;
+}
+
+.hidden {
+  display: none;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  #question {
+    font-size: 18px;
+  }
+}
